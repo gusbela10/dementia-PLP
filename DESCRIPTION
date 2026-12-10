@@ -1,4 +1,4 @@
-Package: plpdem
+Package: plp
 Type: Package
 Title: A Skeleton for Prediction Development Studies that use the PatientLevelPrediction Framework
 Version: 1.0.6

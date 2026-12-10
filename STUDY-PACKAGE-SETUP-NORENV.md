@@ -10,7 +10,7 @@ It is recommended that study organisers add an renv lockfile into the study to e
   devtools::install_github("OHDSI/PatientLevelPrediction")
   
   # install the network package
-  devtools::install_github("ohdsi-studies/plpdem")
+  devtools::install_github("ohdsi-studies/plp")
 ```  
 
 If the above runs sucessfully, you can now proceed to execute the study.

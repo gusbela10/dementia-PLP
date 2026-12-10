@@ -1,5 +1,5 @@
 source(file.path(getwd(),'extras/createDevelopmentPackageFunctions.R'))
-#devtools::source_url("https://raw.github.com/ohdsi/plpdem/issue242/extras/createDevelopmentPackageFunctions.R")
+#devtools::source_url("https://raw.github.com/ohdsi/plp/issue242/extras/createDevelopmentPackageFunctions.R")
 
 packageName <- 'ExamplePrediction'
 baseUrl <- 'https://api.ohdsi.org/WebAPI/'
@@ -96,8 +96,8 @@ jsonList <- createDevelopmentSkeletonSettings(
 createDevelopmentPackage(
   jsonList = jsonList, 
   baseUrl = baseUrl,
-  #skeletonLocation = 'D:/GitHub/plpdem', 
-  skeletonUrl = "https://github.com/ohdsi/plpdem/archive/master.zip",
+  #skeletonLocation = 'D:/GitHub/plp', 
+  skeletonUrl = "https://github.com/ohdsi/plp/archive/master.zip",
   outputLocation = '/Users/jreps/Documents/testing2',
   packageName = packageName
   )

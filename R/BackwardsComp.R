@@ -105,6 +105,6 @@ backwards <- function(predictionAnalysisListFile){
   return(json)
 }
 
-#backwards("/Users/jreps/Documents/github/plpdem/inst/settings/predictionAnalysisList_old.json")
+#backwards("/Users/jreps/Documents/github/plp/inst/settings/predictionAnalysisList_old.json")
 
 

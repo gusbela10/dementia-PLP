@@ -1,6 +1,6 @@
 # Copyright 2020 Observational Health Data Sciences and Informatics
 #
-# This file is part of plpdem
+# This file is part of plp
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -16,12 +16,12 @@
 
 # Format and check code ---------------------------------------------------
 OhdsiRTools::formatRFolder()
-OhdsiRTools::checkUsagePackage("plpdem")
+OhdsiRTools::checkUsagePackage("plp")
 OhdsiRTools::updateCopyrightYearFolder()
 
 # Create manual -----------------------------------------------------------
-shell("rm extras/plpdem.pdf")
-shell("R CMD Rd2pdf ./ --output=extras/plpdem.pdf")
+shell("rm extras/plp.pdf")
+shell("R CMD Rd2pdf ./ --output=extras/plp.pdf")
 
 # Create vignette ---------------------------------------------------------
 rmarkdown::render("vignettes/UsingSkeletonPackage.Rmd",
@@ -42,5 +42,5 @@ rmarkdown::render("vignettes/CreatingStudyPackageInR.Rmd",
                                           number_sections = TRUE))
 
 # Store environment in which the study was executed -----------------------
-OhdsiRTools::insertEnvironmentSnapshotInPackage("plpdem")
+OhdsiRTools::insertEnvironmentSnapshotInPackage("plp")
 

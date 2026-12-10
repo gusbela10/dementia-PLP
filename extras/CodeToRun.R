@@ -1,9 +1,9 @@
-library(plpdem)
+library(plp)
 #=======================
 # USER INPUTS
 #=======================
 # The folder where the study intermediate and result files will be written:
-outputFolder <- "C:/plpdemResults"
+outputFolder <- "C:/plpResults"
 
 # Details for connecting to the server:
 dbms <- "you dbms"
@@ -28,7 +28,7 @@ cohortDatabaseSchema <- 'work database schema'
 tempEmulationSchema <- NULL
 
 # table name where the cohorts will be generated
-cohortTable <- 'plpdemCohort'
+cohortTable <- 'plpCohort'
 
 # here we specify the databaseDetails using the 
 # variables specified above
@@ -47,7 +47,7 @@ databaseDetails <- PatientLevelPrediction::createDatabaseDetails(
 # specify the level of logging 
 logSettings <- PatientLevelPrediction::createLogSettings(
         verbosity = 'INFO', 
-        logName = 'plpdem'
+        logName = 'plp'
 )
 
 
@@ -78,7 +78,7 @@ createShiny <- FALSE
 
 #=======================
 
-plpdem::execute(
+plp::execute(
         databaseDetails = databaseDetails,
         outputFolder = outputFolder,
         createProtocol = createProtocol,

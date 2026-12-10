@@ -4,7 +4,7 @@
 # on the GitHub repository of interest
 downLoadSkeleton <- function(outputFolder,
                              packageName,
-                             skeletonType = 'plpdem'){
+                             skeletonType = 'plp'){
   # check outputFolder exists
   
   # check file.path(outputFolder,  packageName) does not exist
@@ -24,7 +24,7 @@ downLoadSkeleton <- function(outputFolder,
 # change name
 replaceName <- function(packageLocation = getwd(),
                         packageName = 'ValidateRCRI',
-                        skeletonType = 'plpdem'){
+                        skeletonType = 'plp'){
   
   filesToRename <- c(paste0(skeletonType,".Rproj"),paste0("R/",skeletonType,".R"))
   for(f in filesToRename){

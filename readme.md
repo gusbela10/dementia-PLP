@@ -3,7 +3,7 @@ A Package Skeleton for Patient-Level Prediction Studies
 
 A skeleton package, to be used as a starting point when implementing patient-level prediction studies.
 
-Vignette: [Using the package skeleton for patient-level prediction studies](https://raw.githubusercontent.com/OHDSI/plpdem/main/inst/doc/UsingSkeletonPackage.pdf)
+Vignette: [Using the package skeleton for patient-level prediction studies](https://raw.githubusercontent.com/OHDSI/plp/main/inst/doc/UsingSkeletonPackage.pdf)
 
 Suggested Requirements
 ===================

@@ -5,11 +5,11 @@
   "actions":[{
     "type": "fileNameFindAndReplace",
     "input": "packageName",
-    "find": "plpdem"
+    "find": "plp"
   },{
     "type": "stringFindAndReplace",
     "input": "packageName",
-    "find": "plpdem"
+    "find": "plp"
   },{
     "type": "jsonArrayToCsv",
     "input": "cohortDefinitions",

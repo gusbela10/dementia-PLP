@@ -34,7 +34,7 @@ navbar:
       href: https://www.ohdsi.org/past-events/patient-level-prediction/
     github:
       icon: fa-github fa-lg
-      href: https://github.com/OHDSI/plpdem
+      href: https://github.com/OHDSI/plp
 
 reference:
   - title: "Running the study"

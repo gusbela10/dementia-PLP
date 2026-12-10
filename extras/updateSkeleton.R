@@ -10,14 +10,14 @@ updatePackageVersion <- function(force = FALSE) {
   # Get the skeleton version of the current package. The skeleton version is
   # stored in the SkeletonNote field in the DESCRIPTION file.
   skeletonVersion <- packageDescription(
-    pkg = "plpdem",
+    pkg = "plp",
     lib.loc = NULL,
     fields = "SkeletonNote")
   
   # Get the name of the package that is to be updated to rename the new skeleton
   # files accordingly.
   packageName <- packageDescription(
-    pkg = "plpdem",
+    pkg = "plp",
     lib.loc = NULL,
     fields = "Package"
   )

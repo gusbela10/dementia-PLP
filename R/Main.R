@@ -1,6 +1,6 @@
 # Copyright 2020 Observational Health Data Sciences and Informatics
 #
-# This file is part of plpdem
+# This file is part of plp
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -17,7 +17,7 @@
 #' Execute the Study
 #'
 #' @details
-#' This function executes the plpdem Study.
+#' This function executes the plp Study.
 #' 
 #' @param databaseDetails      Database details created using \code{PatientLevelPrediction::createDatabaseDetails()} 
 #' @param outputFolder         Name of local folder to place results; make sure to use forward slashes
@@ -135,7 +135,7 @@ execute <- function(
     
     predictionAnalysisListFile <- system.file("settings",
       "predictionAnalysisList.json",
-      package = "plpdem")
+      package = "plp")
     
     predictionAnalysisList <- tryCatch(
       {PatientLevelPrediction::loadPlpAnalysesJson(file.path(predictionAnalysisListFile))},
@@ -271,13 +271,13 @@ execute <- function(
       tryCatch({
         
         createValidationPackage(
-          devPackageName = 'plpdem',
+          devPackageName = 'plp',
           devDatabaseName = databaseDetails$cdmDatabaseName,
           analysisLocation = outputFolder,
           analysisIds = analysesToValidate,
           outputFolder = outputFolder,
-          validationPackageName = 'plpdemValidation',
-          description = 'validating models in plpdem',
+          validationPackageName = 'plpValidation',
+          description = 'validating models in plp',
           createdBy = 'anonymous',
           organizationName = 'none',
           useHydra = useHydra,

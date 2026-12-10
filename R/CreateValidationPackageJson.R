@@ -1,5 +1,5 @@
 createValidationPackage <- function(
-  devPackageName = 'plpdem',
+  devPackageName = 'plp',
   devDatabaseName,
   analysisLocation,
   analysisIds = NULL,

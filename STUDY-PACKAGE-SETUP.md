@@ -16,9 +16,9 @@ The script below is an example to use for setting up your environment. There are
                                                                                                  
 ## Package setup steps
 
-The setup script below is used to install the **plpdem** package. You will need to modify this setup script as follows:
+The setup script below is used to install the **plp** package. You will need to modify this setup script as follows:
                                                                                               
-- Set the `projectRootFolder` variable to the directory specific to your environment. In this example we are using `C:/plpdem`. This root folder will serve a few purposes:
+- Set the `projectRootFolder` variable to the directory specific to your environment. In this example we are using `C:/plp`. This root folder will serve a few purposes:
   - It will hold the R depdencies in subfolders in this directory.
   - It should be used to hold the output of running the study package.
 - If you need to change the default location where `renv` will install the R package dependencies, uncomment out the line: `Sys.setenv("RENV_PATHS_ROOT"="C:\renv")` and replace `"C:\renv"` with your directory of choice.
@@ -37,25 +37,25 @@ install.packages("renv")
 
 # You need to specify a project folder for the renv (the study specific environment will be 
 # save here) and you need to set you R working direcory to this location before running renv
-projectFolder <- "C:/plpdem"
+projectFolder <- "C:/plp"
 if(!dir.exists(projectFolder)){
 dir.create(projectFolder,   recursive = T)
 }
 setwd(projectFolder)
                                                                                               
 # Download the lock file:
-download.file("https://raw.githubusercontent.com/ohdsi-studies/plpdem/main/renv.lock", "renv.lock")
+download.file("https://raw.githubusercontent.com/ohdsi-studies/plp/main/renv.lock", "renv.lock")
 
 # Build the local library into projectFolder (takes a while):
 renv::init()
 
 # (When not in RStudio, you'll need to restart R now)
 
-# finally install the plpdem package
+# finally install the plp package
 install.packages('devtools')
-devtools::install_github('ohdsi-studies/plpdem')
+devtools::install_github('ohdsi-studies/plp')
 
-library(plpdem)
+library(plp)
 ````                                                                                                 
 # -------------------------------------------------------------
 # What to expect
@@ -95,10 +95,10 @@ Please read the introduction vignette with `vignette("renv")` for more informati
 You can also browse the package documentation online at https://rstudio.github.io/renv.
 ````
 
-You can safely continue by pressing 'y' after this prompt since the renv.lock file is downloaded from the **plpdem** GitHub code repository. Once the installation is complete, you may need to restart R (if you are working outside of RStudio) and you should see this message:
+You can safely continue by pressing 'y' after this prompt since the renv.lock file is downloaded from the **plp** GitHub code repository. Once the installation is complete, you may need to restart R (if you are working outside of RStudio) and you should see this message:
 
 ````
-Project 'C:/plpdem' loaded. [renv 0.x.y]
+Project 'C:/plp' loaded. [renv 0.x.y]
 ````
 
 Now the study package is installed and ready to execute! 

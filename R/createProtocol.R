@@ -17,14 +17,14 @@ createPlpProtocol <- function(
     predictionAnalysisListFile <- system.file(
       "settings",
       "predictionAnalysisList.json",
-      package = "plpdem"
+      package = "plp"
     )
   }
   
   protocolLoc <- system.file(
     "protocol",
     "main.Rmd",
-    package = "plpdem"
+    package = "plp"
   )
   
   rmarkdown::render(

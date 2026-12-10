@@ -9,7 +9,7 @@ If you want to make the package available for others to run, we suggest:
 ```{r setup, include=FALSE}
 # Create the Renv lock file with all the R libraries and versions
 # make sure you are in the study location (check with getwd())
-OhdsiRTools::createRenvLockFile("plpdem")
+OhdsiRTools::createRenvLockFile("plp")
 
 # If your study included python models (such as: adaBoost, neural network, decision tree, random forest, naive bayes or the deep learning)
 # then you also want to keep a copy of the r-reticulate python environment (or the python environment used by changing 'r-reticulate'):

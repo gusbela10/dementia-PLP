@@ -2,11 +2,11 @@ Instructions To Run Study
 ===================
 - Execute the study by running the code in (extras/CodeToRun.R) :
 ```r
-  library(plpdem)
+  library(plp)
   # USER INPUTS
 #=======================
 # The folder where the study intermediate and result files will be written:
-outputFolder <- "C:/plpdemResults"
+outputFolder <- "C:/plpResults"
 
 
 # Details for connecting to the server:
@@ -32,7 +32,7 @@ cohortDatabaseSchema <- 'work database schema'
 oracleTempSchema <- NULL
 
 # table name where the cohorts will be generated
-cohortTable <- 'plpdemCohort'
+cohortTable <- 'plpCohort'
 
 
 # replace NULL with number to sample if needed

@@ -2,7 +2,7 @@
 
 devtools::install_github('ohdsi/OhdsiRTools')
 
-OhdsiRTools::createRenvLockFile(rootPackage = "plpdem",
+OhdsiRTools::createRenvLockFile(rootPackage = "plp",
                                 includeRootPackage = FALSE,
                                 additionalRequiredPackages = c(
                                   "CirceR",

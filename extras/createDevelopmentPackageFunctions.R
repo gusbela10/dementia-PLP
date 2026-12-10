@@ -115,7 +115,7 @@ createDevelopmentPackage <- function(
   jsonFileLocation = NULL, 
   baseUrl,
   skeletonLocation,
-  skeletonUrl = "https://github.com/ohdsi/plpdem/archive/main.zip",
+  skeletonUrl = "https://github.com/ohdsi/plp/archive/main.zip",
   outputLocation,
   packageName){
   
@@ -149,18 +149,18 @@ createDevelopmentPackage <- function(
                  exdir = outputLocation
                  )
     #rename
-    file.rename(file.path(outputLocation,'plpdem-main'), packageLocation)
+    file.rename(file.path(outputLocation,'plp-main'), packageLocation)
     
   } else{
     stop('Please enter either skeletonLocation or skeletonUrl')
   }
   
   
-  # replace 'plpdem' with packageName 
+  # replace 'plp' with packageName 
   replaceName(
     packageLocation = packageLocation,
     packageName = packageName,
-    skeletonType = 'plpdem'
+    skeletonType = 'plp'
     )
   
   # save json fileinto package

@@ -34,7 +34,7 @@ This vignette describes how one can use the package skeleton for patient-level p
 The package skeleton currently implements an examplar study, predicting various outcomes in multiple target populations. If desired (as a test), one can run the package as is. 
 
 ## Open the project in Rstudio
-Make sure to have RStudio installed.  Then open the R project downloaded from ATLAS by decompressing the downloaded folder and clicking on the <plpdem>.Rproj file (where <plpdem> is replaced by the study name you specified in ATLAS).  This should open an RStudio session.
+Make sure to have RStudio installed.  Then open the R project downloaded from ATLAS by decompressing the downloaded folder and clicking on the <plp>.Rproj file (where <plp> is replaced by the study name you specified in ATLAS).  This should open an RStudio session.
 
 
 ## Running the package
@@ -126,7 +126,7 @@ To create a new R package that can be used to externally validate the models you
     createValidationPackage = T  
     #analysesToValidate = 1
 ```
-If you do not set analysesToValidate then all the developed models will be transproted into the validation R package.  To restrict to Analysis 1 and 5 models set: `analysesToValidate = c(1,5)`.  The validation package will be found in your outputFolder directory with the same name as your prediction package but with Validation appended (e.g., outputFolder/<plpdem>Validation).  You can add this valdiation package directory to the studyProtocol on the OHDSI github to share the model with other collaborators. 
+If you do not set analysesToValidate then all the developed models will be transproted into the validation R package.  To restrict to Analysis 1 and 5 models set: `analysesToValidate = c(1,5)`.  The validation package will be found in your outputFolder directory with the same name as your prediction package but with Validation appended (e.g., outputFolder/<plp>Validation).  You can add this valdiation package directory to the studyProtocol on the OHDSI github to share the model with other collaborators. 
 
 Once you run the study you can view the results via a local shiny app by running:
 ```{r eval=FALSE}

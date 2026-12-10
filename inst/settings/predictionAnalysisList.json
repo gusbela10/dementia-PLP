@@ -5,7 +5,7 @@
   },
   "skeletonType": "PatientLevelPredictionStudy",
   "populationSettings": [{
-    "minTimeAtRisk": 364,
+    "minTimeAtRisk": 1,
     "requireTimeAtRisk": true,
     "addExposureDaysToStart": false,
     "riskWindowStart": 1,
@@ -15,9 +15,9 @@
     "includeAllOutcomes": true,
     "priorOutcomeLookback": 99999,
     "binary": true,
-    "removeSubjectsWithPriorOutcome": false,
-    "riskWindowEnd": 365,
-    "firstExposureOnly": false
+    "removeSubjectsWithPriorOutcome": true,
+    "riskWindowEnd": 1825,
+    "firstExposureOnly": true
   }],
   "organizationName": "OHDSI",
   "targetIds": [
@@ -2304,5 +2304,5 @@
   }],
   "conceptSets": [],
   "id": 110,
-  "packageName": "plpdem"
+  "packageName": "plp"
 }

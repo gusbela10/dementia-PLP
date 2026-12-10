@@ -67,7 +67,7 @@ in packaged results.}
 Execute the Study
 }
 \details{
-This function executes the plpdem Study.
+This function executes the plp Study.
 }
 \examples{
 \dontrun{

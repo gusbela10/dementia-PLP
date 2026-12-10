@@ -1,6 +1,6 @@
 # Copyright 2022 Observational Health Data Sciences and Informatics
 #
-# This file is part of plpdem
+# This file is part of plp
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -30,7 +30,7 @@ createCohorts <- function(
                                         cohortTable = databaseDetails$cohortTable
                                       )
   )
-  cohortDefinitionSet <- CohortGenerator::getCohortDefinitionSet(packageName = "plpdem",
+  cohortDefinitionSet <- CohortGenerator::getCohortDefinitionSet(packageName = "plp",
                                                                  settingsFileName = "Cohorts.csv",
                                                                  cohortFileNameValue = "cohortId")
   CohortGenerator::generateCohortSet(connection = connection,
@@ -55,7 +55,7 @@ createCohorts <- function(
 }
 
 addCohortNames <- function(data, IdColumnName = "cohortId", nameColumnName = "cohortName") {
-  pathToCsv <- system.file("Cohorts.csv", package = "plpdem")
+  pathToCsv <- system.file("Cohorts.csv", package = "plp")
 
   idToName <- utils::read.csv(pathToCsv)
   idToName <- idToName[order(idToName$cohortId), ]
